@@ -1,7 +1,12 @@
-# OmniFinance
+# OmniFinance – Financial Literacy Web Application
 
-A financial literacy site with 10 lessons, 50 quiz questions, five calculators, a
-glossary, regulator news, a progress dashboard and a stock-price forecasting demo. Built with HTML, CSS, Bootstrap 5, JavaScript, Firebase and Prophet.
+🚀 **Live Demo:** [Explore OmniFinance](https://omnifinance-7e5b6.web.app/)
+
+A financial literacy web application featuring 10 interactive lessons, 50 quiz questions, five financial calculators, a glossary, financial regulator news, learning progress tracking, and a stock-price forecasting demo.
+
+**Tech Stack:** HTML, CSS, Bootstrap 5, JavaScript, Firebase, Node.js, Python, Prophet.
+
+
 
 ## Run it
 
