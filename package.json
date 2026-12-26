@@ -1,0 +1,12 @@
+{
+  "name": "omnifinance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.mjs",
+    "news": "node scripts/fetch-news.mjs",
+    "test": "node --test tests/omnifinance.test.js"
+  }
+}
